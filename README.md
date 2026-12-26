@@ -1,5 +1,7 @@
 # DefaultRadar — credit-risk model & lending decision
 
+**The 30,000 loans are synthetic:** I generated them, so the results show the method, not a real lender's book.
+
 Predicts loan default, but doesn't stop at a probability: it calibrates the
 scores and turns them into an **approval cutoff that maximizes profit**, then
 explains what drives the risk. Cleaning, feature engineering, model comparison,
