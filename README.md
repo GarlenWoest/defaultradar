@@ -11,7 +11,6 @@ calibration, a cost-based decision, and a leakage audit — end to end.
 
 ![Python](https://img.shields.io/badge/Python-3.9+-blue)
 ![scikit-learn](https://img.shields.io/badge/scikit--learn-1.6-f7931e)
-![Power BI](https://img.shields.io/badge/BI-Power%20BI-yellow)
 
 ## The business question
 
